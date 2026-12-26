@@ -8,7 +8,7 @@ Lab programs and Python implementations covering probability theory, discrete an
 | :---: | :--- | :--- |
 | 1 | Probability Computation, Conditional Probability & Bayes' Theorem | `Lab_Program_1.ipynb` |
 | 2 | Discrete Probability Distributions — Binomial, Poisson & Geometric | `Lab_Pgm_2.ipynb` |
-| 3 | Continuous Probability Distributions — Normal, Exponential & Central Limit Theorem | `Lab_Pgm_3_Continuous_Distributions_CLT.py` |
+| 3 | Continuous Probability Distributions — Normal, Exponential & Central Limit Theorem | `Lab_Pgm_3.py` |
 | 4 | Curve Fitting by Method of Least Squares | `Lab_Pgm_4.ipynb` |
 | 5 | Correlation Analysis & Regression (Linear, Rank) | `Lab_Pgm_5.ipynb` |
 | 6 | Sampling Distributions, Z-Test & Confidence Intervals | `Lab_Pgm_6.ipynb` |
